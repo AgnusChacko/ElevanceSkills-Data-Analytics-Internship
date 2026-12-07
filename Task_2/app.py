@@ -1,5 +1,6 @@
 
 
+
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -372,5 +373,4 @@ st.write(", ".join(top_5_categories))
 st.plotly_chart(
     fig,
     use_container_width=True
-)
 )
